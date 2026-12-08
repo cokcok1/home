@@ -1,12 +1,6 @@
-My Bookmarks PWA v1.0.0
+My Bookmarks PWA v1.1.0
 
-將此資料夾內所有檔案上傳至 GitHub Pages 同一目錄，保留檔名。
-使用 HTTPS 網址開啟，不能透過雙擊本機 HTML 安裝 PWA。
-
-iPhone / iPad：Safari 開啟網址 → 分享 → 加入主畫面 → 如有「以網頁 App 開啟」請開啟 → 加入。
-Android：Chrome 開啟網址 → 選單 → 安裝應用程式／加到主畫面。
-電腦：Chrome 或 Edge 使用網址列安裝圖示；Mac Safari 可使用加入 Dock。
-
-首頁首次成功載入並完成快取後可離線開啟。書籤連結的外部網站仍需要網絡。
-14 個書籤及 6 個內嵌網站圖示均保留。
-更新版本時請同步修改 sw.js 的 CACHE 版本，關閉並重新開啟 App 以使用更新。
+22 個書籤；更新網頁標題與圖示；Toronto 改為 GTA 正式網址。
+新增香港資訊地圖、派件路線、BSF 粵語錄音、野外定向 Team 1／2、九龍街頭及 WhatsApp 工具。
+按用戶要求不包括打小人。圖示縮至 96px 並以獨立檔案儲存。
+首頁支援離線，書籤網站需要網絡。
